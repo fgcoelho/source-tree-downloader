@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Source Tree Downloader",
+  "version": "0.1.0",
+  "description": "Download DevTools resources, including webpack:// source-mapped files.",
+  "devtools_page": "devtools.html",
+  "permissions": [
+    "downloads"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}

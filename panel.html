@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sources Downloader</title>
+    <link rel="stylesheet" href="panel.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="toolbar">
+        <button id="refresh" type="button">Refresh</button>
+        <label class="checkbox">
+          <input id="show-rows" type="checkbox">
+          Show rows
+        </label>
+      </header>
+
+      <section class="filters">
+        <div class="filter-actions">
+          <strong>Types</strong>
+          <button id="select-all-types" type="button">Select all</button>
+          <button id="clear-types" type="button">Clear</button>
+        </div>
+        <label class="search-box">
+          <span>Search</span>
+          <input id="search" type="search" placeholder="Filter by path, URL, type..." autocomplete="off">
+        </label>
+        <div id="type-filters" class="type-filters"></div>
+      </section>
+
+      <div id="status" class="status">Ready.</div>
+      <div class="progress-wrap">
+        <progress id="progress-bar" max="1" value="0"></progress>
+        <span id="progress-label" class="progress-label">Idle</span>
+      </div>
+
+      <div id="resources-tree" class="tree-wrap"></div>
+      <div id="resources-rows" class="rows-wrap hidden">
+        <table>
+          <thead>
+            <tr>
+              <th>Pick</th>
+              <th>Type</th>
+              <th>Path</th>
+              <th>URL</th>
+            </tr>
+          </thead>
+          <tbody id="resource-rows"></tbody>
+        </table>
+      </div>
+
+      <footer class="footer">
+        <button id="download" type="button">Download</button>
+        <span id="count">0 resources</span>
+      </footer>
+    </div>
+
+    <script src="vendor/fflate.js"></script>
+    <script src="panel.js"></script>
+  </body>
+</html>
